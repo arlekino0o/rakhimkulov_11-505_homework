@@ -1,4 +1,4 @@
- public class task0 {
+ public class hw_2.2 {
     public static void main(String[] args) {
         boolean pass = false; //флаг, если нашли место - меняем на true, чтобы другие не сели на то же место
 

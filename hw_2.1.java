@@ -1,4 +1,4 @@
- public class task0 {
+ public class hw_2.1 {
     public static void main(String[] args) {
      //стоимость билетов
         int ticket2d;
