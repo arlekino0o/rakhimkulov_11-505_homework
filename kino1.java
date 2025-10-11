@@ -8,7 +8,7 @@
         //флаги
         boolean found2d = false;
         boolean found3d = false;
-
+        //флаги - пойдет/не пойдет
         boolean vanya;
         boolean andrey;
         boolean katya;
